@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Quadrados</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .quadrado {
+            width: 150px;
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #3498db;
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor: pointer;
+            /* Suaviza a transição do hover */
+            transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Efeito de Hover */
+        .quadrado:hover {
+            transform: translateY(-10px); /* Sobe um pouco */
+            background-color: #2ecc71;    /* Muda para verde */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Cores diferentes para cada um (opcional) */
+        .box-a:hover { background-color: #e74c3c; } /* Vermelho */
+        .box-b:hover { background-color: #f1c40f; } /* Amarelo */
+        .box-c:hover { background-color: #9b59b6; } /* Roxo */
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="quadrado box-a">A</div>
+        <div class="quadrado box-b">B</div>
+        <div class="quadrado box-c">C</div>
+    </div>
+
+</body>
+</html>
