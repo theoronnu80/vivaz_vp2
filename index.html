@@ -3,60 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teste de Quadrados</title>
-    <style>
-        body {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            background-color: #f0f2f5;
-            font-family: Arial, sans-serif;
-        }
-
-        .container {
-            display: flex;
-            gap: 20px;
-        }
-
-        .quadrado {
-            width: 150px;
-            height: 150px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background-color: #3498db;
-            color: white;
-            font-size: 2rem;
-            font-weight: bold;
-            border-radius: 12px;
-            cursor: pointer;
-            /* Suaviza a transição do hover */
-            transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        /* Efeito de Hover */
-        .quadrado:hover {
-            transform: translateY(-10px); /* Sobe um pouco */
-            background-color: #2ecc71;    /* Muda para verde */
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-        }
-
-        /* Cores diferentes para cada um (opcional) */
-        .box-a:hover { background-color: #e74c3c; } /* Vermelho */
-        .box-b:hover { background-color: #f1c40f; } /* Amarelo */
-        .box-c:hover { background-color: #9b59b6; } /* Roxo */
-
-    </style>
+    <title>FAQ - Vivaz Vila Prudente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
-<body>
+<body class="bg-gray-50 text-gray-800 font-sans">
 
-    <div class="container">
-        <div class="quadrado box-a">A</div>
-        <div class="quadrado box-b">B</div>
-        <div class="quadrado box-c">C</div>
-    </div>
+    <header class="bg-blue-700 text-white py-8 px-4 text-center shadow-lg">
+        <h1 class="text-2xl font-bold">Condomínio Vivaz Vila Prudente</h1>
+        <p class="mt-2 opacity-90">Central de Ajuda e Dúvidas Frequentes</p>
+    </header>
+
+    <main class="max-w-4xl mx-auto p-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <a href="#financeiro" class="flex flex-col items-center justify-center p-8 bg-white rounded-2xl shadow-md border-2 border-transparent hover:border-blue-500 hover:shadow-xl transition-all group">
+                <i class="fas fa-file-invoice-dollar text-4xl text-blue-600 mb-4 group-hover:scale-110 transition-transform"></i>
+                <span class="text-xl font-bold">Financeiro e Boletos</span>
+                <span class="text-sm text-gray-500 text-center mt-2">Dúvidas sobre rateio, água, gás e fundo de reserva.</span>
+            </a>
+
+            <a href="#areas-comuns" class="flex flex-col items-center justify-center p-8 bg-white rounded-2xl shadow-md border-2 border-transparent hover:border-blue-500 hover:shadow-xl transition-all group">
+                <i class="fas fa-swimming-pool text-4xl text-blue-600 mb-4 group-hover:scale-110 transition-transform"></i>
+                <span class="text-xl font-bold">Áreas Comuns</span>
+                <span class="text-sm text-gray-500 text-center mt-2">Regras do Rooftop, churrasqueira e academia.</span>
+            </a>
+
+            <a href="#obras" class="flex flex-col items-center justify-center p-8 bg-white rounded-2xl shadow-md border-2 border-transparent hover:border-blue-500 hover:shadow-xl transition-all group">
+                <i class="fas fa-tools text-4xl text-blue-600 mb-4 group-hover:scale-110 transition-transform"></i>
+                <span class="text-xl font-bold">Obras e Reformas</span>
+                <span class="text-sm text-gray-500 text-center mt-2">Envidraçamento, Garden e normas técnicas.</span>
+            </a>
+
+            <a href="#manutencao" class="flex flex-col items-center justify-center p-8 bg-white rounded-2xl shadow-md border-2 border-transparent hover:border-blue-500 hover:shadow-xl transition-all group">
+                <i class="fas fa-elevator text-4xl text-blue-600 mb-4 group-hover:scale-110 transition-transform"></i>
+                <span class="text-xl font-bold">Manutenção</span>
+                <span class="text-sm text-gray-500 text-center mt-2">Status dos elevadores e chamados técnicos.</span>
+            </a>
+
+        </div>
+
+        <div class="mt-12 text-center bg-blue-50 p-6 rounded-xl border border-blue-100">
+            <p class="font-semibold text-blue-800">Não encontrou o que precisava?</p>
+            <button class="mt-4 bg-green-500 text-white px-8 py-3 rounded-full font-bold hover:bg-green-600 transition-colors shadow-lg">
+                <i class="fab fa-whatsapp mr-2"></i> Falar com a Administração
+            </button>
+        </div>
+    </main>
 
 </body>
 </html>
